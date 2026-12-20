@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Knight — Live Paper-Trading Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background:#0f172a; color:#f1f5f9; }
+    .card { background:#1e293b; border:1px solid #334155; border-radius:12px; }
+    .tab.active { background:#0ea5e9; color:#fff; border-color:#0ea5e9; }
+    .chip.active { background:#0ea5e9; color:#fff; border-color:#0ea5e9; }
+  </style>
+</head>
+<body class="antialiased p-4 sm:p-6">
+  <div class="max-w-7xl mx-auto space-y-5">
+    <header class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-700 pb-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-sky-500 to-emerald-500 grid place-items-center font-extrabold text-white">TK</div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h1 class="text-xl font-bold">The <span class="text-sky-400">Knight</span></h1>
+            <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300">Auto Paper · 0 € réel</span>
+          </div>
+          <p class="text-xs text-slate-400" id="updated">Chargement des données cloud…</p>
+        </div>
+      </div>
+      <div class="flex gap-2 flex-wrap">
+        <button class="tab active px-3 py-1.5 rounded-lg border border-slate-700 text-xs font-semibold" data-t="overview">Overview</button>
+        <button class="tab px-3 py-1.5 rounded-lg border border-slate-700 text-xs font-semibold text-slate-300" data-t="portfolio">Positions</button>
+        <button class="tab px-3 py-1.5 rounded-lg border border-slate-700 text-xs font-semibold text-slate-300" data-t="radar">Market Radar</button>
+        <button class="tab px-3 py-1.5 rounded-lg border border-slate-700 text-xs font-semibold text-slate-300" data-t="log">Trades &amp; Audit</button>
+      </div>
+    </header>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+      <div class="card p-3"><div class="text-xs text-slate-400">NAV (€)</div><div id="k-nav" class="text-lg font-bold font-mono mt-0.5">—</div></div>
+      <div class="card p-3"><div class="text-xs text-slate-400">Perf. totale</div><div id="k-ret" class="text-lg font-bold font-mono mt-0.5">—</div></div>
+      <div class="card p-3"><div class="text-xs text-slate-400">Alpha vs SPY</div><div id="k-alpha" class="text-lg font-bold font-mono mt-0.5">—</div></div>
+      <div class="card p-3"><div class="text-xs text-slate-400">Cash EUR</div><div id="k-cash" class="text-lg font-bold font-mono mt-0.5">—</div><div id="k-cash-pct" class="text-xs text-slate-400"></div></div>
+      <div class="card p-3"><div class="text-xs text-slate-400">Régime VIX</div><div id="k-vix" class="text-lg font-bold font-mono mt-0.5">—</div><div id="k-vix-sub" class="text-xs text-slate-400"></div></div>
+      <div class="card p-3"><div class="text-xs text-slate-400">Frais (5 bps)</div><div id="k-fees" class="text-lg font-bold font-mono mt-0.5">—</div></div>
+    </div>
+
+    <section id="v-overview" class="space-y-4">
+      <div class="card p-4">
+        <div class="flex flex-wrap justify-between gap-2 mb-2">
+          <h2 class="text-sm font-bold">Equity Curve — The Knight (€) vs SPY (€)</h2>
+          <span class="text-xs text-slate-400">Bleu : The Knight · Pointillés : SPY (€)</span>
+        </div>
+        <canvas id="eqCanvas" class="w-full" style="height:220px;"></canvas>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="card p-4">
+          <h2 class="text-sm font-bold mb-3">Exposition par région (€)</h2>
+          <div id="regions" class="space-y-2.5 text-xs"></div>
+        </div>
+        <div class="card p-4">
+          <h2 class="text-sm font-bold mb-2">Dernier graphique 4 panneaux</h2>
+          <img src="./knight_daily_report.png" alt="The Knight 4-panel chart" class="w-full rounded-lg border border-slate-700" onerror="this.style.display='none'" />
+        </div>
+      </div>
+    </section>
+
+    <section id="v-portfolio" class="hidden card overflow-x-auto">
+      <table class="w-full text-xs">
+        <thead class="text-slate-400 uppercase border-b border-slate-700">
+          <tr><th class="p-3 text-left">Actif</th><th class="p-3 text-left">Région</th><th class="p-3 text-right">Poids</th><th class="p-3 text-right">Valeur (€)</th><th class="p-3 text-right">P&amp;L (€ / %)</th><th class="p-3 text-right">Stock %</th><th class="p-3 text-right">FX %</th></tr>
+        </thead>
+        <tbody id="pos-body"></tbody>
+      </table>
+    </section>
+
+    <section id="v-radar" class="hidden space-y-3">
+      <div class="card p-3 flex flex-wrap gap-2 items-center">
+        <input id="q" type="search" placeholder="Rechercher ticker, entreprise, secteur…" class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-xs flex-1 min-w-[200px]" />
+        <div id="r-chips" class="flex flex-wrap gap-1.5">
+          <button class="chip active px-2.5 py-1 rounded-full border border-slate-700 text-xs" data-r="all">All</button>
+          <button class="chip px-2.5 py-1 rounded-full border border-slate-700 text-xs" data-r="FR/EU">FR/EU</button>
+          <button class="chip px-2.5 py-1 rounded-full border border-slate-700 text-xs" data-r="US">US</button>
+          <button class="chip px-2.5 py-1 rounded-full border border-slate-700 text-xs" data-r="Asia">Asia</button>
+          <button class="chip px-2.5 py-1 rounded-full border border-slate-700 text-xs" data-r="ETF/Macro">ETF</button>
+        </div>
+      </div>
+      <div class="card overflow-x-auto">
+        <table class="w-full text-xs">
+          <thead class="text-slate-400 uppercase border-b border-slate-700">
+            <tr><th class="p-3 text-left">Actif</th><th class="p-3 text-left">Région / Secteur</th><th class="p-3 text-right">Prix</th><th class="p-3 text-right">1M</th><th class="p-3 text-right">3M</th><th class="p-3 text-right">1A</th><th class="p-3 text-right">Vol</th><th class="p-3 text-right">RSI</th><th class="p-3 text-left">Signal</th></tr>
+          </thead>
+          <tbody id="radar-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="v-log" class="hidden space-y-4">
+      <div class="card overflow-x-auto">
+        <h2 class="text-sm font-bold p-3 border-b border-slate-700">Derniers Trades Exécutés (Fictifs)</h2>
+        <table class="w-full text-xs">
+          <thead class="text-slate-400 uppercase border-b border-slate-700"><tr><th class="p-2.5 text-left">Date</th><th class="p-2.5 text-left">Action</th><th class="p-2.5 text-left">Ticker</th><th class="p-2.5 text-right">Montant (€)</th><th class="p-2.5 text-right">Frais (€)</th><th class="p-2.5 text-left">Thèse</th></tr></thead>
+          <tbody id="tr-body"></tbody>
+        </table>
+      </div>
+      <div class="card p-4">
+        <h2 class="text-sm font-bold mb-2">Journal / Audit Log</h2>
+        <div id="j-list" class="space-y-1.5 text-xs font-mono"></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    let DATA = null, curRegion = 'all';
+    const pct = v => v == null ? '—' : `${v >= 0 ? '+' : ''}${Number(v).toFixed(1)}%`;
+    const cls = v => v >= 0 ? 'text-emerald-400' : 'text-rose-400';
+
+    function drawEq() {
+      const c = document.getElementById('eqCanvas');
+      const dpr = window.devicePixelRatio || 1;
+      const w = Math.max(260, c.getBoundingClientRect().width || 600), h = 220;
+      c.width = w * dpr; c.height = h * dpr;
+      const ctx = c.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const pts = DATA.equity_history.length >= 2 ? DATA.equity_history : [
+        { date: 'Init', nav_eur: DATA.summary.initial_capital_eur, bench_spy_eur: DATA.summary.initial_capital_eur },
+        DATA.equity_history[0] || { date: 'Now', nav_eur: DATA.summary.total_value_eur, bench_spy_eur: DATA.summary.initial_capital_eur }
+      ];
+      const vals = pts.flatMap(p => [p.nav_eur, p.bench_spy_eur]);
+      const lo = Math.min(...vals), hi = Math.max(...vals), span = Math.max(hi - lo, 25);
+      const yMin = lo - span * 0.25, yMax = hi + span * 0.25;
+      const pad = { l: 58, r: 16, t: 16, b: 28 };
+      const xS = i => pad.l + (i / (pts.length - 1)) * (w - pad.l - pad.r);
+      const yS = v => h - pad.b - ((v - yMin) / (yMax - yMin)) * (h - pad.t - pad.b);
+      ctx.strokeStyle = '#334155'; ctx.fillStyle = '#94a3b8'; ctx.font = '11px monospace'; ctx.textAlign = 'right';
+      for (let g = 0; g <= 3; g++) {
+        const v = yMin + g / 3 * (yMax - yMin), y = yS(v);
+        ctx.beginPath(); ctx.moveTo(pad.l, y); ctx.lineTo(w - pad.r, y); ctx.stroke();
+        ctx.fillText('€' + Math.round(v).toLocaleString(), pad.l - 6, y + 3);
+      }
+      ctx.beginPath(); ctx.setLineDash([4,4]); ctx.strokeStyle = '#fbbf24'; ctx.lineWidth = 1.6;
+      pts.forEach((p,i) => i ? ctx.lineTo(xS(i), yS(p.bench_spy_eur)) : ctx.moveTo(xS(i), yS(p.bench_spy_eur)));
+      ctx.stroke(); ctx.setLineDash([]);
+      ctx.beginPath(); ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2.4;
+      pts.forEach((p,i) => i ? ctx.lineTo(xS(i), yS(p.nav_eur)) : ctx.moveTo(xS(i), yS(p.nav_eur)));
+      ctx.stroke();
+      ctx.textAlign = 'center';
+      ctx.fillText(pts[0].date, xS(0), h - 10);
+      ctx.fillText(pts[pts.length - 1].date, xS(pts.length - 1), h - 10);
+    }
+
+    function renderRadar() {
+      const q = document.getElementById('q').value.toLowerCase();
+      const rows = DATA.universe.filter(u => (curRegion === 'all' || u.region === curRegion) && `${u.ticker} ${u.name} ${u.sector}`.toLowerCase().includes(q));
+      document.getElementById('radar-body').innerHTML = rows.map(u => `
+        <tr class="border-b border-slate-800 last:border-0">
+          <td class="p-2.5"><strong>${u.ticker}</strong><div class="text-slate-400">${u.name}</div></td>
+          <td class="p-2.5">${u.region}<div class="text-slate-400">${u.sector}</div></td>
+          <td class="p-2.5 text-right font-mono">${u.price.toFixed(2)} ${u.currency}</td>
+          <td class="p-2.5 text-right font-mono ${cls(u.r1m)}">${pct(u.r1m)}</td>
+          <td class="p-2.5 text-right font-mono ${cls(u.r3m)}">${pct(u.r3m)}</td>
+          <td class="p-2.5 text-right font-mono font-bold ${cls(u.r1y)}">${pct(u.r1y)}</td>
+          <td class="p-2.5 text-right font-mono">${u.vol_3m.toFixed(1)}%</td>
+          <td class="p-2.5 text-right font-mono">${u.rsi_14.toFixed(1)}</td>
+          <td class="p-2.5">${u.signal} ${u.sma_200 ? (u.above_sma200 ? '<span class="text-emerald-400">▲200d</span>' : '<span class="text-rose-400">▼200d</span>') : ''}</td>
+        </tr>`).join('');
+    }
+
+    function render() {
+      const s = DATA.summary;
+      document.getElementById('updated').textContent = `Mis à jour : ${DATA.generated_at || ''} · ${s.universe_count} actifs (50 FR/EU, 50 US, 50 Asie, 10 ETF)`;
+      document.getElementById('k-nav').textContent = `€${s.total_value_eur.toLocaleString('fr-FR', { minimumFractionDigits: 2 })}`;
+      const rEl = document.getElementById('k-ret'); rEl.textContent = `${s.total_return_pct >= 0 ? '+' : ''}${s.total_return_pct.toFixed(2)}%`; rEl.className = `text-lg font-bold font-mono mt-0.5 ${cls(s.total_return_pct)}`;
+      const aEl = document.getElementById('k-alpha'); aEl.textContent = `${s.alpha_pct >= 0 ? '+' : ''}${s.alpha_pct.toFixed(2)} pts`; aEl.className = `text-lg font-bold font-mono mt-0.5 ${cls(s.alpha_pct)}`;
+      document.getElementById('k-cash').textContent = `€${s.cash_eur.toFixed(0)}`;
+      document.getElementById('k-cash-pct').textContent = `${s.cash_pct.toFixed(1)}% (plancher ${s.dynamic_cash_floor_pct}%)`;
+      document.getElementById('k-vix').textContent = s.vix_level ?? '—';
+      document.getElementById('k-vix-sub').textContent = s.vix_regime;
+      document.getElementById('k-fees').textContent = `€${s.cumulative_costs_eur.toFixed(2)}`;
+
+      const colors = { 'FR/EU':'#10b981', US:'#0ea5e9', Asia:'#8b5cf6', 'ETF/Macro':'#f59e0b', Cash:'#64748b' };
+      document.getElementById('regions').innerHTML = Object.entries(s.region_totals_eur).map(([k,v]) => {
+        const p = v / Math.max(s.total_value_eur, 1) * 100;
+        return `<div><div class="flex justify-between mb-1"><strong>${k}</strong><span class="font-mono">€${v.toFixed(0)} (${p.toFixed(1)}%)</span></div><div class="h-2 bg-slate-900 rounded-full overflow-hidden"><div class="h-full" style="width:${p.toFixed(1)}%;background:${colors[k]||'#0ea5e9'}"></div></div></div>`;
+      }).join('');
+
+      document.getElementById('pos-body').innerHTML = DATA.positions.map(p => `
+        <tr class="border-b border-slate-800 last:border-0">
+          <td class="p-3"><strong>${p.ticker}</strong><div class="text-slate-400">${p.name}</div></td>
+          <td class="p-3">${p.region}</td>
+          <td class="p-3 text-right font-mono">${p.weight_pct.toFixed(1)}%</td>
+          <td class="p-3 text-right font-mono font-bold">€${p.value_eur.toFixed(2)}</td>
+          <td class="p-3 text-right font-mono ${cls(p.pnl_eur)}">€${p.pnl_eur >= 0 ? '+' : ''}${p.pnl_eur.toFixed(2)} (${pct(p.pnl_pct)})</td>
+          <td class="p-3 text-right font-mono ${cls(p.stock_pnl_pct)}">${pct(p.stock_pnl_pct)}</td>
+          <td class="p-3 text-right font-mono ${cls(p.fx_pnl_pct)}">${pct(p.fx_pnl_pct)}</td>
+        </tr>`).join('');
+
+      document.getElementById('tr-body').innerHTML = DATA.trades.map(t => `
+        <tr class="border-b border-slate-800 last:border-0">
+          <td class="p-2.5">${t.trade_date}</td><td class="p-2.5 font-bold">${t.action}</td><td class="p-2.5 font-mono">${t.ticker}</td>
+          <td class="p-2.5 text-right font-mono">€${t.amount_eur.toFixed(2)}</td><td class="p-2.5 text-right font-mono">€${t.cost_eur.toFixed(2)}</td>
+          <td class="p-2.5 text-slate-400">${(t.thesis || '').slice(0, 75)}</td>
+        </tr>`).join('');
+
+      document.getElementById('j-list').innerHTML = DATA.journal.slice(0, 25).map(j => `<div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="text-slate-400">${j.created_at} · </span>${j.summary}</div>`).join('');
+      renderRadar(); drawEq();
+    }
+
+    document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
+      document.querySelectorAll('.tab').forEach(x => x.classList.remove('active')); b.classList.add('active');
+      ['overview','portfolio','radar','log'].forEach(id => document.getElementById('v-'+id).classList.toggle('hidden', id !== b.dataset.t));
+      if (b.dataset.t === 'overview' && DATA) drawEq();
+    });
+    document.querySelectorAll('#r-chips button').forEach(b => b.onclick = () => {
+      document.querySelectorAll('#r-chips button').forEach(x => x.classList.remove('active')); b.classList.add('active');
+      curRegion = b.dataset.r; if (DATA) renderRadar();
+    });
+    document.getElementById('q').oninput = () => DATA && renderRadar();
+    window.addEventListener('resize', () => DATA && drawEq());
+    fetch('./data.json?v=' + Date.now()).then(r => r.json()).then(d => { DATA = d; render(); }).catch(e => {
+      document.getElementById('updated').textContent = 'Erreur de chargement data.json : ' + e.message;
+    });
+  </script>
+</body>
+</html>
