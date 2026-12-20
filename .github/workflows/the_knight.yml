@@ -1,0 +1,41 @@
+name: The Knight — Cloud Auto Paper Trading
+
+on:
+  schedule:
+    # UTC times (Paris CET = UTC+1 in winter): 08:30, 15:30, 21:30 UTC -> 09:30, 16:30, 22:30 Paris
+    # (In summer CEST = UTC+2, adjust to 30 7,14,20 * * 1-5)
+    - cron: "30 8,15,21 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  trade-and-report:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Refresh 160 assets, run 10/10 deterministic cycle & generate visual report
+        env:
+          MPLCONFIGDIR: /tmp/mpl
+        run: |
+          python auto_trader.py --refresh --cycle
+          python generate_report.py
+
+      - name: Commit updated virtual portfolio, audit log & 4-panel chart
+        run: |
+          git config user.name "The Knight Bot"
+          git config user.email "the-knight-bot@users.noreply.github.com"
+          git add data/investpilot.db data/audit_log.csv data/universe_snapshot.json outputs/knight_daily_report.png outputs/knight_report_latest.md
+          git diff --cached --quiet || git commit -m "chore(knight): automated paper-trading cycle $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
