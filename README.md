@@ -2,6 +2,8 @@
 
 > **100 % Simulation Virtuelle (`10 000 €` fictifs, zéro argent réel, zéro API courtier)**
 
+### 👉 [Ouvrir le Dashboard Live (GitHub Pages)](https://vnasp03.github.io/the-knight-paper-trader/)
+
 - **Univers :** **160 actifs réels** (`50` FR/EU, `50` US, `50` Asie, `10` ETF/Macro) + **9 devises** + **`^VIX`**.
 - **Règles déterministes `10/10` (« Let Winners Run ») :**
   - Stop-loss **`-10 %`** (prioritaire), cap **`15 %`/action**, plafond sectoriel **`30 %`**, sortie **`Weak`**, réduction **`High Vol`** (`> 60 %`).

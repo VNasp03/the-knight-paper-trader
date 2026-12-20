@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 import datetime
+import json
 from pathlib import Path
 
 import matplotlib
@@ -19,8 +20,10 @@ import numpy as np
 import investpilot_db as idb
 
 OUT_DIR = idb.BASE_DIR / "outputs"
+DOCS_DIR = idb.BASE_DIR / "docs"
 PNG_PATH = OUT_DIR / "knight_daily_report.png"
 MD_PATH = OUT_DIR / "knight_report_latest.md"
+DOCS_JSON = DOCS_DIR / "data.json"
 AUDIT_CSV = idb.DATA_DIR / "audit_log.csv"
 
 
@@ -223,11 +226,22 @@ def build_markdown(data: dict) -> Path:
     return MD_PATH
 
 
+def build_docs_json(data: dict) -> Path:
+    DOCS_DIR.mkdir(parents=True, exist_ok=True)
+    if PNG_PATH.exists():
+        (DOCS_DIR / "knight_daily_report.png").write_bytes(PNG_PATH.read_bytes())
+    payload = dict(data)
+    payload["generated_at"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+    DOCS_JSON.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    return DOCS_JSON
+
+
 def main() -> None:
     data = idb.get_bootstrap_data()
     png = build_chart(data)
     md = build_markdown(data)
-    print(f"REPORT GENERATED:\n  PNG: {png} ({png.stat().st_size:,} bytes)\n  MD : {md} ({md.stat().st_size:,} bytes)")
+    dj = build_docs_json(data)
+    print(f"REPORT GENERATED:\n  PNG : {png} ({png.stat().st_size:,} bytes)\n  MD  : {md} ({md.stat().st_size:,} bytes)\n  JSON: {dj} ({dj.stat().st_size:,} bytes)")
 
 
 if __name__ == "__main__":
