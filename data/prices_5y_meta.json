@@ -1,0 +1,847 @@
+{
+  "RMS.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Luxury"
+  },
+  "VGK": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Broad EU"
+  },
+  "SLV": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Silver"
+  },
+  "GLD": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Gold"
+  },
+  "SMH": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Semiconductors"
+  },
+  "MC.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Luxury"
+  },
+  "QQQ": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "US Tech"
+  },
+  "EEM": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Broad EM"
+  },
+  "XLE": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Energy"
+  },
+  "OR.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Consumer"
+  },
+  "IEF": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Bonds"
+  },
+  "KER.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Luxury"
+  },
+  "AI.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Industrials"
+  },
+  "SU.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Electrification / AI"
+  },
+  "EL.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Healthcare / Luxury"
+  },
+  "AIR.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Aerospace & Defense"
+  },
+  "LR.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Electrical"
+  },
+  "DG.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Infrastructure"
+  },
+  "EN.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Construction / Telecom"
+  },
+  "SAF.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Aerospace & Defense"
+  },
+  "HO.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Defense"
+  },
+  "TLT": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Long Bonds"
+  },
+  "SGO.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Materials"
+  },
+  "TTE.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Energy"
+  },
+  "ENGI.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Utilities"
+  },
+  "VIE.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Utilities"
+  },
+  "SAN.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Healthcare"
+  },
+  "ERF.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Healthcare"
+  },
+  "BNP.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Banking"
+  },
+  "GLE.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Banking"
+  },
+  "EDEN.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Payments"
+  },
+  "CAP.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "IT Services"
+  },
+  "CS.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Insurance"
+  },
+  "RI.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Beverages"
+  },
+  "STMPA.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Semiconductors"
+  },
+  "ORA.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Telecom"
+  },
+  "ACA.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Banking"
+  },
+  "DSY.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Software"
+  },
+  "BN.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Consumer Staples"
+  },
+  "SPY": {
+    "currency": "USD",
+    "region": "ETF/Macro",
+    "sector": "Broad US"
+  },
+  "RNO.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Automotive"
+  },
+  "STLAP.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Automotive"
+  },
+  "ML.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Automotive"
+  },
+  "URW.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Real Estate"
+  },
+  "PUB.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Media / Ads"
+  },
+  "MT.AS": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Metals"
+  },
+  "ADYEN.AS": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Payments"
+  },
+  "SAP.DE": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Software"
+  },
+  "SIE.DE": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Industrials"
+  },
+  "ALV.DE": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Insurance"
+  },
+  "NOVO-B.CO": {
+    "currency": "DKK",
+    "region": "FR/EU",
+    "sector": "Healthcare / GLP-1"
+  },
+  "RACE.MI": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Luxury Auto"
+  },
+  "CA.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Retail"
+  },
+  "NESN.SW": {
+    "currency": "CHF",
+    "region": "FR/EU",
+    "sector": "Consumer Staples"
+  },
+  "RHM.DE": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Defense"
+  },
+  "SAN.MC": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Banking"
+  },
+  "DTE.DE": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Telecom"
+  },
+  "NVDA": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Semiconductors / AI"
+  },
+  "AMZN": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Cloud / Retail"
+  },
+  "BVI.PA": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Services"
+  },
+  "GOOGL": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Cloud / Ads / AI"
+  },
+  "AMD": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Semiconductors"
+  },
+  "META": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Digital Ads / AI"
+  },
+  "AAPL": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Consumer Tech"
+  },
+  "AVGO": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Semiconductors"
+  },
+  "IBE.MC": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Utilities / Renewables"
+  },
+  "MSFT": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Cloud / AI"
+  },
+  "INTC": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Semiconductors"
+  },
+  "QCOM": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Semiconductors"
+  },
+  "NFLX": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Streaming"
+  },
+  "ORCL": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Cloud / DB"
+  },
+  "ADBE": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Software"
+  },
+  "CRM": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Software / SaaS"
+  },
+  "TSLA": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "EV / Autonomy"
+  },
+  "PANW": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Cybersecurity"
+  },
+  "ASML.AS": {
+    "currency": "EUR",
+    "region": "FR/EU",
+    "sector": "Semiconductors"
+  },
+  "NOW": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Software / AI"
+  },
+  "MU": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Memory / AI"
+  },
+  "TXN": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Semiconductors"
+  },
+  "CRWD": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Cybersecurity"
+  },
+  "PLTR": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "AI / Defense"
+  },
+  "LLY": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Healthcare / GLP-1"
+  },
+  "UBER": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Mobility"
+  },
+  "UNH": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Healthcare"
+  },
+  "JNJ": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Healthcare"
+  },
+  "ABBV": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Pharma"
+  },
+  "ISRG": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "MedTech"
+  },
+  "JPM": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Banking"
+  },
+  "MS": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Wealth / IB"
+  },
+  "MRK": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Pharma"
+  },
+  "BLK": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Asset Management"
+  },
+  "PFE": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Pharma"
+  },
+  "V": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Payments"
+  },
+  "MA": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Payments"
+  },
+  "BRK-B": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Diversified"
+  },
+  "TMO": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Life Sciences"
+  },
+  "GS": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Investment Banking"
+  },
+  "PYPL": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Payments"
+  },
+  "BAC": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Banking"
+  },
+  "COST": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Retail"
+  },
+  "HD": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Retail"
+  },
+  "PG": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Consumer Staples"
+  },
+  "WMT": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Retail"
+  },
+  "CVX": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Energy"
+  },
+  "CAT": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Industrials"
+  },
+  "TSM": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "Semiconductors"
+  },
+  "NKE": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Apparel"
+  },
+  "KO": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Beverages"
+  },
+  "GRAB": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "Mobility / Fintech"
+  },
+  "LMT": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Defense"
+  },
+  "ASX": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "Semiconductors"
+  },
+  "UMC": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "Semiconductors"
+  },
+  "PEP": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Beverages"
+  },
+  "HDB": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "Banking / India"
+  },
+  "SE": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "E-Commerce / Gaming"
+  },
+  "IBN": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "Banking / India"
+  },
+  "U11.SI": {
+    "currency": "SGD",
+    "region": "Asia",
+    "sector": "Banking / SG"
+  },
+  "O39.SI": {
+    "currency": "SGD",
+    "region": "Asia",
+    "sector": "Banking / SG"
+  },
+  "D05.SI": {
+    "currency": "SGD",
+    "region": "Asia",
+    "sector": "Banking / SG"
+  },
+  "INFY": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "IT Services / India"
+  },
+  "WIT": {
+    "currency": "USD",
+    "region": "Asia",
+    "sector": "IT Services / India"
+  },
+  "Z74.SI": {
+    "currency": "SGD",
+    "region": "Asia",
+    "sector": "Telecom / SG"
+  },
+  "0700.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Tech / Gaming"
+  },
+  "C6L.SI": {
+    "currency": "SGD",
+    "region": "Asia",
+    "sector": "Aviation / SG"
+  },
+  "3690.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Consumer Tech"
+  },
+  "9988.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "E-Commerce / Cloud"
+  },
+  "XOM": {
+    "currency": "USD",
+    "region": "US",
+    "sector": "Energy"
+  },
+  "1299.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Insurance"
+  },
+  "9618.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "E-Commerce"
+  },
+  "0388.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Exchange"
+  },
+  "0939.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Banking"
+  },
+  "1211.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "EV / Batteries"
+  },
+  "1810.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Consumer Tech"
+  },
+  "2318.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Insurance"
+  },
+  "7203.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Automotive"
+  },
+  "9888.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "AI / Search"
+  },
+  "7267.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Automotive"
+  },
+  "0981.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Semiconductors"
+  },
+  "8035.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Semiconductors"
+  },
+  "0883.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Energy"
+  },
+  "6758.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Tech / Media"
+  },
+  "6857.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Semiconductors"
+  },
+  "6861.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Automation"
+  },
+  "6954.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Robotics"
+  },
+  "9999.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Gaming"
+  },
+  "9984.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Tech Investing"
+  },
+  "7974.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Gaming"
+  },
+  "9983.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Retail"
+  },
+  "8306.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Banking"
+  },
+  "8031.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Trading House"
+  },
+  "8058.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Trading House"
+  },
+  "6501.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Industrials"
+  },
+  "7011.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Defense / Power"
+  },
+  "0005.HK": {
+    "currency": "HKD",
+    "region": "Asia",
+    "sector": "Banking"
+  },
+  "005930.KS": {
+    "currency": "KRW",
+    "region": "Asia",
+    "sector": "Semiconductors"
+  },
+  "4063.T": {
+    "currency": "JPY",
+    "region": "Asia",
+    "sector": "Materials"
+  },
+  "005380.KS": {
+    "currency": "KRW",
+    "region": "Asia",
+    "sector": "Automotive"
+  },
+  "000660.KS": {
+    "currency": "KRW",
+    "region": "Asia",
+    "sector": "Memory / HBM"
+  },
+  "035420.KS": {
+    "currency": "KRW",
+    "region": "Asia",
+    "sector": "Internet / AI"
+  },
+  "105560.KS": {
+    "currency": "KRW",
+    "region": "Asia",
+    "sector": "Banking"
+  },
+  "EURJPY=X": {
+    "currency": "JPY",
+    "region": "FX",
+    "sector": "FX"
+  },
+  "EURUSD=X": {
+    "currency": "USD",
+    "region": "FX",
+    "sector": "FX"
+  },
+  "EURDKK=X": {
+    "currency": "DKK",
+    "region": "FX",
+    "sector": "FX"
+  },
+  "EURHKD=X": {
+    "currency": "HKD",
+    "region": "FX",
+    "sector": "FX"
+  },
+  "EURSGD=X": {
+    "currency": "SGD",
+    "region": "FX",
+    "sector": "FX"
+  },
+  "^VIX": {
+    "currency": "USD",
+    "region": "VIX",
+    "sector": "VIX"
+  },
+  "EURCHF=X": {
+    "currency": "CHF",
+    "region": "FX",
+    "sector": "FX"
+  },
+  "EURGBP=X": {
+    "currency": "GBP",
+    "region": "FX",
+    "sector": "FX"
+  },
+  "EURKRW=X": {
+    "currency": "KRW",
+    "region": "FX",
+    "sector": "FX"
+  }
+}

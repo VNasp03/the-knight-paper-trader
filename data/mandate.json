@@ -1,0 +1,17 @@
+{
+  "name": "Martin Apard — Dynamic Multi-Asset Virtual Portfolio",
+  "mode": "PAPER_TRADING_SIMULATION_ZERO_REAL_MONEY",
+  "base_currency": "EUR",
+  "initial_capital_eur": 10000.0,
+  "risk_profile": "Dynamic (growth & macro trends with disciplined risk caps)",
+  "universe": "Core global ETFs + US & European conviction equities",
+  "cadence": "Weekly Investment Committee (every weekend / Monday)",
+  "approval_rule": "Strict human-in-the-loop: NEVER execute even a virtual trade without Martin's explicit green light.",
+  "constraints": {
+    "max_single_equity_pct": 15.0,
+    "min_cash_pct": 5.0,
+    "transaction_cost_bps": 5.0,
+    "stop_review_drawdown_pct": -12.0
+  },
+  "benchmark": "SPY (converted to EUR via EURUSD=X)"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "week_01_2026-12-20",
+  "title": "Comité #1 — Allocation initiale dynamique (10 000 €)",
+  "date": "2026-12-20",
+  "market_data_as_of": "2026-12-18",
+  "eurusd": 1.07,
+  "status": "pending_approval",
+  "macro_summary": [
+    "BCE : 3e hausse de taux de 2026 le 17 décembre (+25 bps, taux de dépôt à 2,75 % dès le 23 déc.) face à une inflation énergétique persistante (~3,1 %).",
+    "Fed : posture higher-for-longer (4,00–4,25 %) et dollar fort (EUR/USD à 1,07, -9,1 % sur 1 an).",
+    "Marchés : reprise US sélective mais forte volatilité sur l'IA (NVDA -37,8 % sur 3M, vol 87 %), résilience d'ASML (+49,1 % 1A), d'Amazon (+16,3 % 1A) et d'Eli Lilly (+23,5 % 1A)."
+  ],
+  "trades": [
+    {"action": "BUY", "ticker": "SPY", "name": "SPDR S&P 500 ETF", "bucket": "Core ETF", "weight_pct": 25, "amount_eur": 2500, "thesis": "Socle actions US (+8,1 % sur 1A, vol 22 %), bénéficiant d'un dollar solide face à la BCE restrictive.", "invalidation": "Clôture sous -12 % depuis entrée ou récession US confirmée."},
+    {"action": "BUY", "ticker": "VGK", "name": "Vanguard FTSE Europe ETF", "bucket": "Core ETF", "weight_pct": 10, "amount_eur": 1000, "thesis": "Diversification Europe volontairement modérée après la hausse BCE (RSI 33,7 proche survendu).", "invalidation": "Dégradation croissance zone euro sous 0,5 %."},
+    {"action": "BUY", "ticker": "IEF", "name": "iShares US Treasury 7-10Y", "bucket": "Hedge / Macro", "weight_pct": 8, "amount_eur": 800, "thesis": "Amortisseur obligataire faible volatilité (6,5 %, +1,2 % sur 3M) contre un choc actions/IA.", "invalidation": "Poussée inflationniste obligeant la Fed à remonter nettement ses taux."},
+    {"action": "BUY", "ticker": "GLD", "name": "SPDR Gold Shares", "bucket": "Hedge / Macro", "weight_pct": 7, "amount_eur": 700, "thesis": "Couverture dette souveraine / géopolitique — taille prudente après une chute de -32,6 % depuis le pic 1A.", "invalidation": "Cassure franche de tendance avec hausse des taux réels."},
+    {"action": "BUY", "ticker": "AMZN", "name": "Amazon.com Inc.", "bucket": "Conviction US", "weight_pct": 10, "amount_eur": 1000, "thesis": "Tendance la plus propre parmi les mega-caps US (+16,3 % 1A, +2,3 % 3M, RSI 56).", "invalidation": "Ralentissement AWS ou marges sous pression (-12 % stop-review)."},
+    {"action": "BUY", "ticker": "LLY", "name": "Eli Lilly and Co.", "bucket": "Conviction US", "weight_pct": 9, "amount_eur": 900, "thesis": "Leader santé peu sensible aux taux (+23,5 % 1A, +13,0 % 3M) sur repli court terme (RSI 32,9).", "invalidation": "Revers réglementaire / concurrentiel majeur GLP-1."},
+    {"action": "BUY", "ticker": "ASML.AS", "name": "ASML Holding N.V.", "bucket": "Conviction EU", "weight_pct": 8, "amount_eur": 800, "thesis": "Monopole EUV européen au cœur de l'infrastructure IA (+49,1 % 1A, +2,7 % 1M) — plafonné à 8 % (vol 52 %).", "invalidation": "Baisse du carnet de commandes / nouvelles restrictions export Chine."},
+    {"action": "BUY", "ticker": "AIR.PA", "name": "Airbus SE", "bucket": "Conviction EU", "weight_pct": 7, "amount_eur": 700, "thesis": "Champion aéronautique & défense résilient (+4,7 % 1A, +2,5 % 3M, DD -7,7 %).", "invalidation": "Retards majeurs de livraisons ou rupture chaîne fournisseurs."},
+    {"action": "BUY", "ticker": "MSFT", "name": "Microsoft Corp.", "bucket": "Conviction US", "weight_pct": 6, "amount_eur": 600, "thesis": "Entrée progressive sur leader cloud/IA après consolidation (-10,9 % 1M, RSI 38,4).", "invalidation": "Dégradation croissance Azure ou ROIC CapEx IA."}
+  ],
+  "cash_retained_eur": 1000,
+  "watchlist": [
+    {"ticker": "NVDA", "name": "Nvidia", "reason": "Volatilité extrême (87,1 %) et chute de -37,8 % sur 3M — attendre stabilisation avant d'entrer."},
+    {"ticker": "SU.PA", "name": "Schneider Electric", "reason": "Très beau thème data centers / électrification mais repli -21,8 % sur 3M — surveiller un retournement."},
+    {"ticker": "MC.PA", "name": "LVMH", "reason": "Tendance baissière forte (-40,5 % 1A, RSI 35) — ne pas attraper un couteau qui tombe avant confirmation."}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "mode": "PAPER_TRADING_SIMULATION_ZERO_REAL_MONEY",
+  "base_currency": "EUR",
+  "created_date": "2026-12-20",
+  "last_updated": "2026-12-20",
+  "initial_capital_eur": 10000.0,
+  "cash_eur": 10000.0,
+  "cumulative_costs_eur": 0.0,
+  "benchmark_spy_shares": null,
+  "benchmark_start_eur": 10000.0,
+  "positions": {},
+  "executed_proposals": []
+}
