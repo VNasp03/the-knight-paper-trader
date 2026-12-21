@@ -356,6 +356,9 @@ def refresh_snapshot_online() -> dict:
             else:
                 results.append(val)
     results.sort(key=lambda x: (x["region"], x["ticker"]))
+    if len(results) < 50:
+        print(f"[REFRESH_ABORTED] Only {len(results)} assets fetched — keeping previous snapshot untouched.")
+        return {"fx_rates_per_eur": fx_rates, "vix": vix_val, "assets": [], "aborted": True}
     payload = {"fx_rates_per_eur": fx_rates, "vix": vix_val, "assets": results}
     idb.SNAPSHOT_PATH.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
     idb.seed_from_snapshot(seed_proposals=False)
