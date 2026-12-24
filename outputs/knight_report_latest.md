@@ -7,29 +7,29 @@
 ## 1. Résumé Portefeuille (EUR)
 | Métrique | Valeur |
 |---|---:|
-| **Valeur totale (NAV)** | **€10,022.47** |
-| **Performance cumulée** | **+0.22%** |
-| **Benchmark SPY (€)** | +0.09% |
-| **Alpha vs SPY** | **+0.13 pts** |
-| **Cash disponible** | €498.62 (5.0% · plancher 5%) |
-| **Régime `^VIX`** | `15.68` (**CALM**) |
+| **Valeur totale (NAV)** | **€10,115.02** |
+| **Performance cumulée** | **+1.15%** |
+| **Benchmark SPY (€)** | +1.31% |
+| **Alpha vs SPY** | **-0.16 pts** |
+| **Cash disponible** | €498.62 (4.9% · plancher 5%) |
+| **Régime `^VIX`** | `15.13` (**CALM**) |
 | **Frais simulés cumulés (`5 bps`)** | €4.75 |
 
 ## 2. Positions actuelles
 | Ticker | Région | Poids | Valeur (€) | P&L (€ / %) | Stock % | FX % | Alerte |
 |---|---|---:|---:|---:|---:|---:|---|
-| **SPY** (SPDR S&P 500 ETF) | ETF/Macro | 22.0% | €2,202.08 | €+2.08 (+0.09%) | +0.18% | -0.09% | OK |
-| **AI.PA** (Air Liquide) | FR/EU | 9.1% | €909.29 | €+9.29 (+1.03%) | +1.03% | +0.00% | OK |
-| **LLY** (Eli Lilly) | US | 9.0% | €903.83 | €+3.83 (+0.43%) | +0.51% | -0.09% | OK |
-| **AMZN** (Amazon) | US | 8.2% | €824.86 | €+24.86 (+3.11%) | +3.20% | -0.09% | OK |
-| **IEF** (iShares US Treasury 7-10Y) | ETF/Macro | 8.0% | €797.65 | €-2.35 (-0.29%) | -0.21% | -0.09% | OK |
-| **OR.PA** (L'Oréal) | FR/EU | 8.0% | €797.34 | €-2.66 (-0.33%) | -0.33% | +0.00% | OK |
-| **V** (Visa) | US | 6.1% | €614.20 | €+14.20 (+2.37%) | +2.45% | -0.09% | OK |
-| **ASML.AS** (ASML Holding) | FR/EU | 5.7% | €568.88 | €-31.12 (-5.19%) | -5.19% | +0.00% | OK |
-| **SAN.PA** (Sanofi) | FR/EU | 5.1% | €508.04 | €+11.41 (+2.30%) | +2.30% | +0.00% | OK |
-| **GLD** (SPDR Gold Shares) | ETF/Macro | 4.9% | €493.13 | €-6.87 (-1.37%) | -1.29% | -0.09% | OK |
-| **TSM** (TSMC (ADR)) | Asia | 4.9% | €488.36 | €-11.64 (-2.33%) | -2.24% | -0.09% | OK |
-| **6758.T** (Sony Group) | Asia | 4.2% | €416.19 | €+16.19 (+4.05%) | +4.31% | -0.25% | OK |
+| **SPY** (SPDR S&P 500 ETF) | ETF/Macro | 22.0% | €2,228.74 | €+28.74 (+1.31%) | +1.73% | -0.42% | OK |
+| **LLY** (Eli Lilly) | US | 9.1% | €920.14 | €+20.14 (+2.24%) | +2.67% | -0.42% | OK |
+| **AI.PA** (Air Liquide) | FR/EU | 9.1% | €918.87 | €+18.87 (+2.10%) | +2.10% | +0.00% | OK |
+| **AMZN** (Amazon) | US | 8.2% | €826.59 | €+26.59 (+3.32%) | +3.76% | -0.42% | OK |
+| **OR.PA** (L'Oréal) | FR/EU | 8.0% | €807.71 | €+7.71 (+0.96%) | +0.96% | +0.00% | OK |
+| **IEF** (iShares US Treasury 7-10Y) | ETF/Macro | 7.9% | €794.92 | €-5.08 (-0.64%) | -0.22% | -0.42% | OK |
+| **V** (Visa) | US | 6.2% | €624.02 | €+24.02 (+4.00%) | +4.44% | -0.42% | OK |
+| **ASML.AS** (ASML Holding) | FR/EU | 5.7% | €576.95 | €-23.05 (-3.84%) | -3.84% | +0.00% | OK |
+| **SAN.PA** (Sanofi) | FR/EU | 5.1% | €515.71 | €+19.08 (+3.84%) | +3.84% | +0.00% | OK |
+| **GLD** (SPDR Gold Shares) | ETF/Macro | 4.9% | €496.92 | €-3.08 (-0.62%) | -0.20% | -0.42% | OK |
+| **TSM** (TSMC (ADR)) | Asia | 4.9% | €491.12 | €-8.88 (-1.78%) | -1.37% | -0.42% | OK |
+| **6758.T** (Sony Group) | Asia | 4.1% | €414.71 | €+14.71 (+3.68%) | +4.36% | -0.65% | OK |
 
 ## 3. Derniers achats / ventes (15 plus récents)
 | Date | Action | Ticker | Quantité | Montant (€) | Frais (€) | Thèse |
@@ -52,12 +52,12 @@
 DATE | ACTION | TICKER | REGLE_DECLENCHEE | SCORE | R1A_% | R3M_% | VOL3M_% | RSI14 | POIDS_% | MONTANT_EUR | FRAIS_EUR
 2026-12-20 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-20 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
-2026-12-20 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-21 | BUY | SAN.PA | BUY_PULLBACK_VOLSIZE | 31.14 | 25.64 | 32.77 | 30.8 | 30.2 | 4.98 | 496.63 | 0.25
 2026-12-21 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-22 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-22 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-23 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-23 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
+2026-12-24 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-24 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 ```
