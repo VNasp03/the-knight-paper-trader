@@ -1,4 +1,4 @@
-# The Knight — Rapport Complet (2026-12-25)
+# The Knight — Rapport Complet (2026-12-26)
 
 > **100 % Simulation Virtuelle** *(zéro argent réel, zéro ordre courtier)*
 
@@ -7,10 +7,10 @@
 ## 1. Résumé Portefeuille (EUR)
 | Métrique | Valeur |
 |---|---:|
-| **Valeur totale (NAV)** | **€10,111.34** |
-| **Performance cumulée** | **+1.11%** |
-| **Benchmark SPY (€)** | +1.32% |
-| **Alpha vs SPY** | **-0.21 pts** |
+| **Valeur totale (NAV)** | **€10,136.13** |
+| **Performance cumulée** | **+1.36%** |
+| **Benchmark SPY (€)** | +1.71% |
+| **Alpha vs SPY** | **-0.35 pts** |
 | **Cash disponible** | €498.62 (4.9% · plancher 5%) |
 | **Régime `^VIX`** | `14.82` (**CALM**) |
 | **Frais simulés cumulés (`5 bps`)** | €4.75 |
@@ -18,18 +18,18 @@
 ## 2. Positions actuelles
 | Ticker | Région | Poids | Valeur (€) | P&L (€ / %) | Stock % | FX % | Alerte |
 |---|---|---:|---:|---:|---:|---:|---|
-| **SPY** (SPDR S&P 500 ETF) | ETF/Macro | 22.0% | €2,229.04 | €+29.04 (+1.32%) | +1.77% | -0.44% | OK |
-| **LLY** (Eli Lilly) | US | 9.1% | €919.78 | €+19.78 (+2.20%) | +2.65% | -0.44% | OK |
+| **SPY** (SPDR S&P 500 ETF) | ETF/Macro | 22.1% | €2,237.64 | €+37.64 (+1.71%) | +1.77% | -0.05% | OK |
+| **LLY** (Eli Lilly) | US | 9.1% | €923.33 | €+23.33 (+2.59%) | +2.65% | -0.05% | OK |
 | **AI.PA** (Air Liquide) | FR/EU | 9.1% | €918.87 | €+18.87 (+2.10%) | +2.10% | +0.00% | OK |
-| **AMZN** (Amazon) | US | 8.2% | €826.12 | €+26.12 (+3.26%) | +3.72% | -0.44% | OK |
+| **AMZN** (Amazon) | US | 8.2% | €829.30 | €+29.30 (+3.66%) | +3.72% | -0.05% | OK |
 | **OR.PA** (L'Oréal) | FR/EU | 8.0% | €807.71 | €+7.71 (+0.96%) | +0.96% | +0.00% | OK |
-| **IEF** (iShares US Treasury 7-10Y) | ETF/Macro | 7.9% | €794.57 | €-5.43 (-0.68%) | -0.24% | -0.44% | OK |
-| **V** (Visa) | US | 6.2% | €624.16 | €+24.16 (+4.03%) | +4.48% | -0.44% | OK |
+| **IEF** (iShares US Treasury 7-10Y) | ETF/Macro | 7.9% | €797.64 | €-2.36 (-0.30%) | -0.24% | -0.05% | OK |
+| **V** (Visa) | US | 6.2% | €626.57 | €+26.57 (+4.43%) | +4.48% | -0.05% | OK |
 | **ASML.AS** (ASML Holding) | FR/EU | 5.7% | €576.95 | €-23.05 (-3.84%) | -3.84% | +0.00% | OK |
 | **SAN.PA** (Sanofi) | FR/EU | 5.1% | €515.71 | €+19.08 (+3.84%) | +3.84% | +0.00% | OK |
-| **GLD** (SPDR Gold Shares) | ETF/Macro | 4.9% | €495.50 | €-4.50 (-0.90%) | -0.46% | -0.44% | OK |
-| **TSM** (TSMC (ADR)) | Asia | 4.8% | €488.07 | €-11.93 (-2.39%) | -1.96% | -0.44% | OK |
-| **6758.T** (Sony Group) | Asia | 4.1% | €416.24 | €+16.24 (+4.06%) | +4.36% | -0.29% | OK |
+| **GLD** (SPDR Gold Shares) | ETF/Macro | 4.9% | €497.41 | €-2.59 (-0.52%) | -0.46% | -0.05% | OK |
+| **TSM** (TSMC (ADR)) | Asia | 4.8% | €489.95 | €-10.05 (-2.01%) | -1.96% | -0.05% | OK |
+| **6758.T** (Sony Group) | Asia | 4.1% | €416.42 | €+16.42 (+4.10%) | +4.33% | -0.22% | OK |
 
 ## 3. Derniers achats / ventes (15 plus récents)
 | Date | Action | Ticker | Quantité | Montant (€) | Frais (€) | Thèse |
@@ -50,7 +50,6 @@
 ## 4. Dernières lignes Audit Log (`audit_log.csv`)
 ```text
 DATE | ACTION | TICKER | REGLE_DECLENCHEE | SCORE | R1A_% | R3M_% | VOL3M_% | RSI14 | POIDS_% | MONTANT_EUR | FRAIS_EUR
-2026-12-21 | BUY | SAN.PA | BUY_PULLBACK_VOLSIZE | 31.14 | 25.64 | 32.77 | 30.8 | 30.2 | 4.98 | 496.63 | 0.25
 2026-12-21 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-22 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-22 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
@@ -60,4 +59,5 @@ DATE | ACTION | TICKER | REGLE_DECLENCHEE | SCORE | R1A_% | R3M_% | VOL3M_% | RS
 2026-12-24 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-25 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-25 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
+2026-12-26 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 ```
