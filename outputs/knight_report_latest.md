@@ -7,29 +7,29 @@
 ## 1. Résumé Portefeuille (EUR)
 | Métrique | Valeur |
 |---|---:|
-| **Valeur totale (NAV)** | **€10,171.45** |
-| **Performance cumulée** | **+1.71%** |
-| **Benchmark SPY (€)** | +1.92% |
-| **Alpha vs SPY** | **-0.20 pts** |
+| **Valeur totale (NAV)** | **€10,129.29** |
+| **Performance cumulée** | **+1.29%** |
+| **Benchmark SPY (€)** | +1.27% |
+| **Alpha vs SPY** | **+0.03 pts** |
 | **Cash disponible** | €498.62 (4.9% · plancher 5%) |
-| **Régime `^VIX`** | `15.55` (**CALM**) |
+| **Régime `^VIX`** | `15.92` (**CALM**) |
 | **Frais simulés cumulés (`5 bps`)** | €4.75 |
 
 ## 2. Positions actuelles
 | Ticker | Région | Poids | Valeur (€) | P&L (€ / %) | Stock % | FX % | Alerte |
 |---|---|---:|---:|---:|---:|---:|---|
-| **SPY** (SPDR S&P 500 ETF) | ETF/Macro | 22.0% | €2,242.19 | €+42.19 (+1.92%) | +1.54% | +0.37% | OK |
-| **LLY** (Eli Lilly) | US | 9.1% | €924.82 | €+24.82 (+2.76%) | +2.38% | +0.37% | OK |
-| **AI.PA** (Air Liquide) | FR/EU | 9.1% | €921.54 | €+21.54 (+2.39%) | +2.39% | +0.00% | OK |
-| **AMZN** (Amazon) | US | 8.2% | €832.33 | €+32.33 (+4.04%) | +3.65% | +0.37% | OK |
-| **OR.PA** (L'Oréal) | FR/EU | 8.0% | €808.41 | €+8.41 (+1.05%) | +1.05% | +0.00% | OK |
-| **IEF** (iShares US Treasury 7-10Y) | ETF/Macro | 7.9% | €800.96 | €+0.96 (+0.12%) | -0.25% | +0.37% | OK |
-| **V** (Visa) | US | 6.2% | €628.78 | €+28.78 (+4.80%) | +4.41% | +0.37% | OK |
-| **ASML.AS** (ASML Holding) | FR/EU | 5.8% | €588.84 | €-11.16 (-1.86%) | -1.86% | +0.00% | OK |
-| **SAN.PA** (Sanofi) | FR/EU | 5.1% | €515.10 | €+18.47 (+3.72%) | +3.72% | +0.00% | OK |
-| **GLD** (SPDR Gold Shares) | ETF/Macro | 4.9% | €494.40 | €-5.60 (-1.12%) | -1.49% | +0.37% | OK |
-| **TSM** (TSMC (ADR)) | Asia | 4.8% | €491.93 | €-8.07 (-1.61%) | -1.98% | +0.37% | OK |
-| **6758.T** (Sony Group) | Asia | 4.2% | €423.54 | €+23.54 (+5.89%) | +6.27% | -0.36% | OK |
+| **SPY** (SPDR S&P 500 ETF) | ETF/Macro | 22.0% | €2,227.84 | €+27.84 (+1.27%) | +0.71% | +0.55% | OK |
+| **LLY** (Eli Lilly) | US | 9.1% | €926.22 | €+26.22 (+2.91%) | +2.35% | +0.55% | OK |
+| **AI.PA** (Air Liquide) | FR/EU | 9.1% | €921.14 | €+21.14 (+2.35%) | +2.35% | +0.00% | OK |
+| **AMZN** (Amazon) | US | 8.2% | €832.52 | €+32.52 (+4.07%) | +3.49% | +0.55% | OK |
+| **OR.PA** (L'Oréal) | FR/EU | 7.9% | €803.90 | €+3.90 (+0.49%) | +0.49% | +0.00% | OK |
+| **IEF** (iShares US Treasury 7-10Y) | ETF/Macro | 7.9% | €800.72 | €+0.72 (+0.09%) | -0.46% | +0.55% | OK |
+| **V** (Visa) | US | 6.2% | €628.92 | €+28.92 (+4.82%) | +4.24% | +0.55% | OK |
+| **ASML.AS** (ASML Holding) | FR/EU | 5.8% | €586.75 | €-13.25 (-2.21%) | -2.21% | +0.00% | OK |
+| **SAN.PA** (Sanofi) | FR/EU | 5.1% | €514.59 | €+17.96 (+3.62%) | +3.62% | +0.00% | OK |
+| **GLD** (SPDR Gold Shares) | ETF/Macro | 4.8% | €486.08 | €-13.92 (-2.78%) | -3.32% | +0.55% | OK |
+| **TSM** (TSMC (ADR)) | Asia | 4.8% | €484.44 | €-15.56 (-3.11%) | -3.65% | +0.55% | OK |
+| **6758.T** (Sony Group) | Asia | 4.1% | €417.55 | €+17.55 (+4.39%) | +4.33% | +0.05% | OK |
 
 ## 3. Derniers achats / ventes (15 plus récents)
 | Date | Action | Ticker | Quantité | Montant (€) | Frais (€) | Thèse |
@@ -50,7 +50,6 @@
 ## 4. Dernières lignes Audit Log (`audit_log.csv`)
 ```text
 DATE | ACTION | TICKER | REGLE_DECLENCHEE | SCORE | R1A_% | R3M_% | VOL3M_% | RSI14 | POIDS_% | MONTANT_EUR | FRAIS_EUR
-2026-12-23 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-24 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-24 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-25 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
@@ -59,5 +58,6 @@ DATE | ACTION | TICKER | REGLE_DECLENCHEE | SCORE | R1A_% | R3M_% | VOL3M_% | RS
 2026-12-28 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-29 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-29 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
+2026-12-30 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 2026-12-30 | HOLD | PORTFOLIO | NO_SIGNAL | NA | NA | NA | NA | NA | 100.00 | 0.00 | 0.00
 ```
